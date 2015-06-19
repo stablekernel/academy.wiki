@@ -75,7 +75,8 @@ if (somethingIsTrue) {
 
 Responsible for:
 * modeling data and behavior for core domain concepts
-* mapping to remote data structures (if they accurately represent the remote entity)  
+* mapping to local persistence structures
+* potentially mapping to remote data structures (if local model closely matches remote model)  
 
 Used by:
 * Fragments
