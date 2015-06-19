@@ -68,28 +68,35 @@ if (somethingIsTrue) {
 }
 ```
 
-##### Class Responsibilities w/in the Domain Model
 
-###### Entities
+### Class Responsibilities w/in the Domain Model
+
+##### Entities
+
 Responsible for:
 * modeling data and behavior for core domain concepts
-* mapping to remote data structures (if they accurately represent the remote entity)
+* mapping to remote data structures (if they accurately represent the remote entity)  
+
 Used by:
 * Fragments
 * ViewModels
 * Managers
 
-###### Managers
+
+##### Managers
+
 Responsible for:
 * coordinating backend related activities
 * deciding between local or remote data access
 * delegating to web service objects
 * delegating to disk persistence objects
 * housing domain logic that exists outside of a single domain entities
+
 Used by:
 * Fragments
 
-###### WebServices
+##### WebServices
+
 Responsible for: 
 * remote persistent data storage
 * remote procedure calls
@@ -99,14 +106,17 @@ Responsible for:
  * base endpoints 
  * request/response body
 * serializing/deserializing between entities and JSON/XML
+
 Used by:
 * Managers
 
-###### Stores
+##### Stores
+
 Responsible for:
 * local persistent disk storage
 * serializing/deserializing between entities and disk
 * optimizing for specific disk persistence implementation
+
 Used by:
 * Managers
 
