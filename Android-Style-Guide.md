@@ -129,6 +129,7 @@ Fragment Arguments      |`ARGS_KEY_NAME`
 Intent Extras           |`EXTRA_KEY_NAME`  
 onActivityResult Data  	|`DATA_KEY_NAME`  
 Request Code 		|`REQUEST_CODE_NAME`  
+Saved Instance State    |`SAVED_KEY_NAME`
 
 #### Fragments
 
