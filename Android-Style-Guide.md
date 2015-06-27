@@ -68,6 +68,14 @@ if (somethingIsTrue) {
 }
 ```
 
+##### Alignment
+Align method calls when multi-line
+```
+setPointsChanges.debounce(2, TimeUnit.SECONDS)
+                .flatMap(sp -> equipmentManager.setSetPoint(equipment, WH, sp))
+                .compose(Rx.bind(this))
+                .subscribe(this);
+```
 
 ### Class Responsibilities w/in the Domain Model
 
