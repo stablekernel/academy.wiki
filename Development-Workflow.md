@@ -9,6 +9,7 @@
   0. Include a link to the PT story
   0. Include testing steps
   0. Find someone to own reviewing, testing and merging your branch.  (Typically the team lead)
+  0. Finishing this PR is your highest priority above all new work
 
 ### Continuous Integration via Travis CI
 * PRs and master are automatically built and tested here: https://magnum.travis-ci.com
